@@ -1,4 +1,4 @@
-FROM twentycrm/twenty:v2.71.0
+FROM twentycrm/twenty:v2.73.0
 
 # BullMQ worker: emails, imports, workflow runs. Migrations and cron
 # registration stay on the server (upstream compose does the same).
